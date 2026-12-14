@@ -1,5 +1,5 @@
 /* HUMANOVA · shared design system
-   Warm ink, paper cream, one coral pulse. Funnel Display for voice,
+   Warm ink, paper cream, one BNB gold pulse. Funnel Display for voice,
    Funnel Sans for text, Space Mono for vitals. Mobile first. */
 
 @font-face { font-family: "Funnel Display"; src: url("../fonts/FunnelDisplay-700.ttf") format("truetype"); font-weight: 700; font-display: swap; }
@@ -17,10 +17,10 @@
   --cream: #faf3ea;
   --cream-dim: rgba(250, 243, 234, .7);
   --cream-faint: rgba(250, 243, 234, .44);
-  --coral: #ff4d3d;
-  --coral-dim: rgba(255, 77, 61, .14);
-  --amber: #f4a66e;
-  --gold: #f2b33d;
+  --coral: #f0b90b;
+  --coral-dim: rgba(240, 185, 11, .14);
+  --amber: #f0b90b;
+  --gold: #f0b90b;
   --line: rgba(250, 243, 234, .15);
   --line-soft: rgba(250, 243, 234, .08);
   --radius: 18px;
@@ -41,7 +41,7 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
-::selection { background: var(--coral); color: var(--cream); }
+::selection { background: var(--coral); color: var(--night); }
 img { max-width: 100%; }
 a { color: var(--amber); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -61,7 +61,7 @@ a:hover { text-decoration: underline; }
 }
 .ticker-tag {
   flex: 0 0 auto; display: flex; align-items: center;
-  padding: 7px 14px; background: var(--coral); color: var(--cream);
+  padding: 7px 14px; background: var(--coral); color: var(--night);
   font-family: var(--mono); font-weight: 700; text-transform: uppercase;
   letter-spacing: .12em; font-size: 11px;
 }
@@ -120,7 +120,7 @@ h3 { font-size: 21px; }
   display: inline-flex; align-items: center; gap: 9px;
   font-family: var(--mono); font-weight: 700; font-size: 14px;
   padding: 13px 22px; border-radius: 999px; border: 1px solid var(--coral);
-  background: var(--coral); color: var(--cream); cursor: pointer;
+  background: var(--coral); color: var(--night); cursor: pointer;
 }
 .btn:hover { text-decoration: none; filter: brightness(1.08); }
 .btn.ghost { background: transparent; color: var(--cream); border-color: var(--line); }
