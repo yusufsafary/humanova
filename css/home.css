@@ -52,7 +52,7 @@
 .step-num { font-family: var(--disp); font-weight: 800; font-size: 34px; color: var(--coral); }
 .rate-big { font-family: var(--disp); font-weight: 800; font-size: clamp(26px, 5vw, 34px); }
 .rate-card p { color: var(--cream-dim); font-size: 14.5px; margin: 8px 0 0; }
-.gold-card { border-color: rgba(242, 179, 61, .4); }
+.gold-card { border-color: rgba(240, 185, 11, .45); }
 .gold-card .rate-big { color: var(--gold); }
 
 /* ---------- specimen ---------- */
