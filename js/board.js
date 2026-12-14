@@ -153,7 +153,7 @@
         var y = waveY(x, spikes, amp, phase);
         if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
       }
-      ctx.strokeStyle = "rgba(255,77,61,.28)"; ctx.lineWidth = 7; ctx.stroke();
+      ctx.strokeStyle = "rgba(240,185,11,.28)"; ctx.lineWidth = 7; ctx.stroke();
       ctx.strokeStyle = "#f0b90b"; ctx.lineWidth = 2.4; ctx.stroke();
       var hx = W * 0.82, hy = waveY(hx, spikes, amp, phase);
       ctx.beginPath(); ctx.arc(hx, hy, 4, 0, Math.PI * 2); ctx.fillStyle = "#faf3ea"; ctx.fill();
